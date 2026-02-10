@@ -1,0 +1,146 @@
+{
+  "_note": "Component keys are from the Lynx library. Use nodeId for local components in iCentral file.",
+  "components": {
+    "button": {
+      "key": "1150e1862b4140a1931ce208d5912d56721d4153",
+      "nodeId": "3724:93139",
+      "page": "Button",
+      "properties": ["Style", "Size", "Icon Only", "State", "Background"],
+      "variants": {
+        "primary-default": "Style=Primary, Size=Default, Icon Only=No, State=Default, Background=On Light"
+      }
+    },
+    "text-field": {
+      "key": "a88f8416daf495d1ba8fb049ac4a167784d21ee0",
+      "nodeId": "4233:34604",
+      "page": "Form Fields",
+      "properties": ["State", "Background", "Size"]
+    },
+    "toggle": {
+      "key": "1ab23444ad985ee5b1c78fc83eb57d20c82ca3bf",
+      "nodeId": "4233:34999",
+      "page": "Form Fields",
+      "properties": ["State", "On or Off", "Background"]
+    },
+    "radio-button-group": {
+      "key": "1ab9f4dc2f6fc5b3ea004ef2445d8948bc7125cb",
+      "nodeId": "4233:35287",
+      "page": "Form Fields",
+      "properties": ["Background", "Orientation"]
+    },
+    "global-header": {
+      "key": "a98e805ae7cb144582ef3920201d275f856acd72",
+      "nodeId": "4559:3476",
+      "page": "Global Header",
+      "properties": ["State"]
+    },
+    "mobile-navigation": {
+      "key": "6e84d66b33d3671536443f4b8f64a60d731f48ab",
+      "nodeId": "4479:3114",
+      "page": "Navigation",
+      "properties": ["State"]
+    },
+    "mobile-view-toggle": {
+      "key": "60039b10ede3ae3e78b46fc6b92ca4b34036227c",
+      "nodeId": "4656:5443",
+      "page": "Navigation",
+      "properties": ["State"]
+    },
+    "nav-item": {
+      "key": "241cd4188564f2d53f87e3375130937c4cccc921",
+      "nodeId": "4656:5562",
+      "page": "Navigation",
+      "properties": ["Nav State", "State", "Level"]
+    },
+    "central-control-nav": {
+      "key": "7b20dedf0db0231484d6f4b7f2d8585bb67ddf00",
+      "nodeId": "4442:4571",
+      "page": "Navigation",
+      "properties": ["Open", "Page"]
+    },
+    "tab": {
+      "key": "4b1826350a6382bc516e71fe48da6dc91da731cb",
+      "nodeId": "4341:13941",
+      "page": "Tabs",
+      "properties": ["State", "Size"]
+    },
+    "tabs": {
+      "key": "003d3389b4807421408238f3ce76e7ee3a32b7e1",
+      "nodeId": "4341:13695",
+      "page": "Tabs",
+      "properties": ["Size"]
+    },
+    "filter-tab": {
+      "key": "5cd78bc0b0954225e59d52dd77030babfbe65be9",
+      "nodeId": "4663:5064",
+      "page": "Tabs",
+      "properties": ["State", "Size"]
+    },
+    "filter-tabs": {
+      "key": "2794ed03aefc1e4f3a33a3f75c18d6dc28291119",
+      "nodeId": "4681:10814",
+      "page": "Tabs",
+      "properties": ["Property 1"]
+    },
+    "station-list-item": {
+      "key": "fa2c641351a9ba6da9f60d0707d0adc746f20a15",
+      "nodeId": "4489:3148",
+      "page": "Table Rows",
+      "properties": ["Selectable", "Level", "State"]
+    },
+    "course-report-table-header": {
+      "key": "d2903c7c9ffdfa1fc1d05cc9d9f623e4920290b0",
+      "nodeId": "4442:3045",
+      "page": "Table Rows",
+      "properties": ["Level"]
+    },
+    "watering-plan-table-header": {
+      "key": "78c329c8e8a309562602dcc2478099e0bb74ed64",
+      "nodeId": "4443:4042",
+      "page": "Table Rows",
+      "properties": ["Level"]
+    },
+    "base-card": {
+      "key": "87c09aae399b93fc37398449d4a0a54eb3d889bc",
+      "nodeId": "6602:2662",
+      "page": "Modal",
+      "properties": ["Property 1"]
+    }
+  },
+  "icentral-local-components": {
+    "_note": "These components exist in the iCentral file, not the library. Use nodeId with figma.getNodeByIdAsync().",
+    "nav-mobile": {
+      "nodeId": "4658:61300",
+      "name": "Nav / Mobile",
+      "size": { "width": 393, "height": 123 }
+    },
+    "nav-tablet": {
+      "nodeId": "4658:61298",
+      "name": "Nav / Tablet"
+    },
+    "nav-desktop": {
+      "nodeId": "4658:59090",
+      "name": "Nav / Desktop"
+    },
+    "mobile-cta": {
+      "nodeId": "2473:47870",
+      "name": "Buttons=Single",
+      "key": "748a69a8ad3d9d4472d268fe019b17d4215d45a0",
+      "size": { "width": 393, "height": 106 }
+    },
+    "page-header": {
+      "nodeId": "2473:47863",
+      "key": "59fc26b6e2febfaa9a06332b1180f7cda9814cdd"
+    }
+  },
+  "library": {
+    "fileKey": "LmGfiG7j53UgKg8ryf3HYH",
+    "name": "Toro Lynx Component Library"
+  },
+  "notes": {
+    "instantiation": "For local iCentral components, use: const comp = await figma.getNodeByIdAsync('nodeId'); comp.createInstance();",
+    "library-components": "For library components, use figma.importComponentByKeyAsync(key) - but many are NOT published",
+    "variants": "Set variant properties after instantiation using instance.setProperties({ 'PropertyName': 'Value' })",
+    "mobile-screen-pattern": "Mobile screens use: Nav/Mobile at top (y=0), Content area (y=123), Mobile CTA at bottom (y=746)"
+  }
+}
